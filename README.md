@@ -1,6 +1,8 @@
 # Dhanraj Acharya
 
-CEO at [Pirimid Fintech](https://pirimid.com), returning to hands-on engineering after years on the business side. I build in the fintech space — trading systems, portfolio tracking, wealth tech. Currently shipping a real-time portfolio tracker API.
+Full-Stack Engineer with 9+ years in fintech — trading systems, portfolio tracking, wealth tech.
+Currently returning to hands-on engineering after leading a 35-person team.
+Building a real-time portfolio tracker API.
 
 ---
 
@@ -17,7 +19,9 @@ CEO at [Pirimid Fintech](https://pirimid.com), returning to hands-on engineering
 
 ### Currently Building
 
-A **real-time portfolio tracker API** — designed for retail investors who want live P&L, asset allocation, and performance analytics without the overhead of enterprise tools. Built on Node.js and PostgreSQL, deployed on AWS.
+A **real-time portfolio tracker API** built for the trading/wealth tech domain.
+Node.js + PostgreSQL backend, deployed on Railway.
+Focus: clean architecture, CI/CD from day one, and domain accuracy for financial data.
 
 ---
 
