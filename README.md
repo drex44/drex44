@@ -1,8 +1,6 @@
 # Dhanraj Acharya
 
 Full-Stack Engineer with 9+ years in fintech — trading systems, portfolio tracking, wealth tech.
-Currently returning to hands-on engineering after leading a 35-person team.
-Building a real-time portfolio tracker API.
 
 ---
 
@@ -14,14 +12,6 @@ Building a real-time portfolio tracker API.
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-
----
-
-### Currently Building
-
-A **real-time portfolio tracker API** built for the trading/wealth tech domain.
-Node.js + PostgreSQL backend, deployed on Railway.
-Focus: clean architecture, CI/CD from day one, and domain accuracy for financial data.
 
 ---
 
