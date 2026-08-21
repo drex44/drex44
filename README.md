@@ -17,7 +17,7 @@ Full-Stack Engineer with 9+ years in fintech — trading systems, portfolio trac
 
 ### Writing
 
-I write about fintech engineering, system design, and the realities of building software in regulated domains. → [medium.com/@dhanraj_acharya](https://medium.com/@dhanraj_acharya)
+I write about engineering, system design, and the realities of building software in regulated domains. → [medium.com/@dhanraj_acharya](https://medium.com/@dhanraj_acharya)
 
 ---
 
